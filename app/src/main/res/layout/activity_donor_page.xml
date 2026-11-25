@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/b1"
+    tools:context=".doctorPage">
+
+    <ImageView
+        android:id="@+id/donorPageImgProfile"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageimageView15"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/donorPageimageView15"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageimageView15"
+        app:srcCompat="@drawable/profile" />
+
+    <ImageView
+        android:id="@+id/donorPageImgRequest"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="100dp"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageimageView15"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/donorPageimageView15"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageimageView15"
+        app:srcCompat="@drawable/acceptanddecline" />
+
+    <ImageView
+        android:id="@+id/donorPageImgPreRequest"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="60dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageImgProfile"
+        app:layout_constraintHorizontal_bias="0.501"
+        app:layout_constraintStart_toStartOf="@+id/donorPageImgProfile"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageImgProfile"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/list" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Profile"
+        android:textColor="@color/buttoncolor"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageImgProfile"
+        app:layout_constraintStart_toStartOf="@+id/donorPageImgProfile"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageImgProfile" />
+
+    <TextView
+        android:id="@+id/donorPagetextView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="5dp"
+        android:text="Donations Request"
+        android:textColor="@color/buttoncolor"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageImgRequest"
+        app:layout_constraintHorizontal_bias="0.36"
+        app:layout_constraintStart_toStartOf="@+id/donorPageImgRequest"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageImgRequest" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Previous Request"
+        android:textColor="@color/buttoncolor"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageImgPreRequest"
+        app:layout_constraintStart_toStartOf="@+id/donorPageImgPreRequest"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageImgPreRequest"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ImageView
+        android:id="@+id/donorPageimageView15"
+        android:layout_width="363dp"
+        android:layout_height="192dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/donorprofil" />
+
+    <ImageView
+        android:id="@+id/donorPageImgLogout"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="60dp"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageImgRequest"
+        app:layout_constraintStart_toStartOf="@+id/donorPageImgRequest"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageImgRequest"
+        app:srcCompat="@drawable/logouticon" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Logout"
+        android:textColor="@color/buttoncolor"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageImgLogout"
+        app:layout_constraintStart_toStartOf="@+id/donorPageImgLogout"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageImgLogout" />
+
+    <TextView
+        android:id="@+id/donorPageTxtName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="@+id/donorPageimageView15"
+        app:layout_constraintStart_toStartOf="@+id/donorPageimageView15"
+        app:layout_constraintTop_toBottomOf="@+id/donorPageimageView15" />
+</androidx.constraintlayout.widget.ConstraintLayout>

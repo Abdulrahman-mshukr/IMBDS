@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.IMBDS">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/donorprofil"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NewApp">
+        <activity android:name=".bloodBank"></activity>
+        <activity android:name=".receptionProfile" />
+        <activity android:name=".receptionDonationConfirm" />
+        <activity android:name=".donationRequests" />
+        <activity android:name=".donorPreviousRequest" />
+        <activity android:name=".donorRequest" />
+        <activity android:name=".donorProfile" />
+        <activity android:name=".doctorProfile" />
+        <activity android:name=".newPatient" />
+        <activity android:name=".logIn" />
+        <activity android:name=".receptionRegister" />
+        <activity android:name=".receptionPage" />
+        <activity android:name=".doctorPage" />
+        <activity android:name=".donorPage" />
+        <activity android:name=".NewHospital" />
+        <activity android:name=".doctorRegister" />
+        <activity android:name=".DonorRegister" />
+        <activity android:name=".Register" />
+        <activity android:name=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

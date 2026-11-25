@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/b1"
+    tools:context=".newPatient">
+
+    <ImageView
+        android:id="@+id/imageView25"
+        android:layout_width="149dp"
+        android:layout_height="121dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/patient" />
+
+    <EditText
+        android:id="@+id/newPatientTxtID"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="20dp"
+        android:backgroundTint="@color/white"
+        android:ems="10"
+        android:hint="Patient ID"
+        android:inputType="textPersonName"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        app:layout_constraintEnd_toEndOf="@+id/imageView25"
+        app:layout_constraintStart_toStartOf="@+id/imageView25"
+        app:layout_constraintTop_toBottomOf="@+id/imageView25" />
+
+    <EditText
+        android:id="@+id/newPatientTxtName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="20dp"
+        android:backgroundTint="@color/white"
+        android:ems="10"
+        android:hint="Patient Name"
+        android:inputType="textPersonName"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        app:layout_constraintEnd_toEndOf="@+id/newPatientTxtID"
+        app:layout_constraintStart_toStartOf="@+id/newPatientTxtID"
+        app:layout_constraintTop_toBottomOf="@+id/newPatientTxtID" />
+
+    <Spinner
+        android:id="@+id/newPatientSpnBlod"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="20dp"
+        android:entries="@array/bloodtype"
+        app:layout_constraintEnd_toEndOf="@+id/newPatientTxtName"
+        app:layout_constraintStart_toStartOf="@+id/newPatientTxtName"
+        app:layout_constraintTop_toBottomOf="@+id/newPatientTxtName" />
+
+    <Spinner
+        android:id="@+id/newPatientSpnHospital"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/newPatientSpnBlod"
+        app:layout_constraintStart_toStartOf="@+id/newPatientSpnBlod"
+        app:layout_constraintTop_toBottomOf="@+id/newPatientSpnBlod" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup5"
+        android:layout_width="359dp"
+        android:layout_height="42dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="20dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="@+id/newPatientSpnHospital"
+        app:layout_constraintStart_toStartOf="@+id/newPatientSpnHospital"
+        app:layout_constraintTop_toBottomOf="@+id/newPatientSpnHospital">
+
+        <RadioButton
+            android:id="@+id/newPatientRadMale"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:buttonTint="@color/buttoncolor"
+            android:text="Male"
+            android:textColor="@color/white" />
+
+        <RadioButton
+            android:id="@+id/newPatientRadFemale"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:buttonTint="@color/buttoncolor"
+            android:text="Female"
+            android:textColor="@color/white" />
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/newPatientTxtPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="20dp"
+        android:backgroundTint="@color/white"
+        android:ems="10"
+        android:hint="Patient Phone"
+        android:inputType="textPersonName"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        app:layout_constraintEnd_toEndOf="@+id/radioGroup5"
+        app:layout_constraintStart_toStartOf="@+id/radioGroup5"
+        app:layout_constraintTop_toBottomOf="@+id/radioGroup5" />
+
+    <Button
+        android:id="@+id/newPatientBtnSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="@color/buttoncolor"
+        android:text="Save"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/newPatientTxtPhone"
+        app:layout_constraintStart_toStartOf="@+id/newPatientTxtPhone"
+        app:layout_constraintTop_toBottomOf="@+id/newPatientTxtPhone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

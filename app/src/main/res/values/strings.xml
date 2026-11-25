@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">IMBDS</string>
+    <string-array name="bloodtype">
+        <item>Choose Blood Type</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>O+</item>
+        <item>O-</item>
+    </string-array>
+    <string-array name="users_type">
+        <item>select user</item>
+        <item>Donor</item>
+        <item>Doctor</item>
+        <item>Reception</item>
+    </string-array>
+</resources>

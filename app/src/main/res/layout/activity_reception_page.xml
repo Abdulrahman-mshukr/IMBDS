@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/b1"
+    tools:context=".receptionPage">
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="228dp"
+        android:layout_height="199dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/rec1" />
+
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="74dp"
+        android:layout_height="62dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/logo" />
+
+    <ImageView
+        android:id="@+id/receptionImgConfirm"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="120dp"
+        app:layout_constraintEnd_toEndOf="@+id/imageView10"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/imageView10"
+        app:layout_constraintTop_toBottomOf="@+id/imageView10"
+        app:srcCompat="@drawable/confirm" />
+
+    <ImageView
+        android:id="@+id/receptionImgProfile"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="120dp"
+        app:layout_constraintEnd_toEndOf="@+id/imageView10"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/imageView10"
+        app:layout_constraintTop_toBottomOf="@+id/imageView10"
+        app:srcCompat="@drawable/profile" />
+
+    <ImageView
+        android:id="@+id/receptionImgLogout"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="70dp"
+        app:layout_constraintEnd_toEndOf="@+id/receptionImgProfile"
+        app:layout_constraintStart_toStartOf="@+id/receptionImgProfile"
+        app:layout_constraintTop_toBottomOf="@+id/receptionImgProfile"
+        app:srcCompat="@drawable/logouticon" />
+
+    <TextView
+        android:id="@+id/receptionPageTxt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/imageView10"
+        app:layout_constraintStart_toStartOf="@+id/imageView10"
+        app:layout_constraintTop_toBottomOf="@+id/imageView10" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Confirm"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@+id/receptionImgConfirm"
+        app:layout_constraintStart_toStartOf="@+id/receptionImgConfirm"
+        app:layout_constraintTop_toBottomOf="@+id/receptionImgConfirm" />
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Profile"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@+id/receptionImgProfile"
+        app:layout_constraintStart_toStartOf="@+id/receptionImgProfile"
+        app:layout_constraintTop_toBottomOf="@+id/receptionImgProfile" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Logout"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@+id/receptionImgLogout"
+        app:layout_constraintHorizontal_bias="0.347"
+        app:layout_constraintStart_toStartOf="@+id/receptionImgLogout"
+        app:layout_constraintTop_toBottomOf="@+id/receptionImgLogout" />
+
+    <ImageView
+        android:id="@+id/receptionImgBloodBank"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="70dp"
+        app:layout_constraintEnd_toEndOf="@+id/receptionImgConfirm"
+        app:layout_constraintStart_toStartOf="@+id/receptionImgConfirm"
+        app:layout_constraintTop_toBottomOf="@+id/receptionImgConfirm"
+        app:srcCompat="@drawable/bloodbank" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Blood Bank"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="@+id/receptionImgBloodBank"
+        app:layout_constraintStart_toStartOf="@+id/receptionImgBloodBank"
+        app:layout_constraintTop_toBottomOf="@+id/receptionImgBloodBank" />
+</androidx.constraintlayout.widget.ConstraintLayout>

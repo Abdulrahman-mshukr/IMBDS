@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/b1"
+    tools:context=".doctorPage">
+
+    <ImageView
+        android:id="@+id/doctorPageImgProfile"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintEnd_toEndOf="@+id/imageView15"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/imageView15"
+        app:layout_constraintTop_toBottomOf="@+id/imageView15"
+        app:srcCompat="@drawable/profile" />
+
+    <ImageView
+        android:id="@+id/doctorPageImgNewPatient"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="100dp"
+        app:layout_constraintEnd_toEndOf="@+id/imageView15"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/imageView15"
+        app:layout_constraintTop_toBottomOf="@+id/imageView15"
+        app:srcCompat="@drawable/patient" />
+
+    <ImageView
+        android:id="@+id/doctorPageImgSendRequest"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="60dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/doctorPageImgProfile"
+        app:layout_constraintHorizontal_bias="0.501"
+        app:layout_constraintStart_toStartOf="@+id/doctorPageImgProfile"
+        app:layout_constraintTop_toBottomOf="@+id/doctorPageImgProfile"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/sendrequest" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Profile"
+        android:textColor="@color/buttoncolor"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/doctorPageImgProfile"
+        app:layout_constraintStart_toStartOf="@+id/doctorPageImgProfile"
+        app:layout_constraintTop_toBottomOf="@+id/doctorPageImgProfile" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="New Patient"
+        android:textColor="@color/buttoncolor"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/doctorPageImgNewPatient"
+        app:layout_constraintHorizontal_bias="0.366"
+        app:layout_constraintStart_toStartOf="@+id/doctorPageImgNewPatient"
+        app:layout_constraintTop_toBottomOf="@+id/doctorPageImgNewPatient" />
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Send Request"
+        android:textColor="@color/buttoncolor"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/doctorPageImgSendRequest"
+        app:layout_constraintStart_toStartOf="@+id/doctorPageImgSendRequest"
+        app:layout_constraintTop_toBottomOf="@+id/doctorPageImgSendRequest"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ImageView
+        android:id="@+id/imageView15"
+        android:layout_width="363dp"
+        android:layout_height="192dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/doctoricon" />
+
+    <ImageView
+        android:id="@+id/imageView16"
+        android:layout_width="111dp"
+        android:layout_height="113dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/logo" />
+
+    <ImageView
+        android:id="@+id/doctorPageImgLogout"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="60dp"
+        app:layout_constraintEnd_toEndOf="@+id/doctorPageImgNewPatient"
+        app:layout_constraintStart_toStartOf="@+id/doctorPageImgNewPatient"
+        app:layout_constraintTop_toBottomOf="@+id/doctorPageImgNewPatient"
+        app:srcCompat="@drawable/logouticon" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Logout"
+        android:textColor="@color/buttoncolor"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/doctorPageImgLogout"
+        app:layout_constraintStart_toStartOf="@+id/doctorPageImgLogout"
+        app:layout_constraintTop_toBottomOf="@+id/doctorPageImgLogout" />
+
+    <TextView
+        android:id="@+id/doctorPageTxtName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TextView"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="@+id/imageView15"
+        app:layout_constraintStart_toStartOf="@+id/imageView15"
+        app:layout_constraintTop_toBottomOf="@+id/imageView15" />
+</androidx.constraintlayout.widget.ConstraintLayout>

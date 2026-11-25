@@ -1,0 +1,38 @@
+﻿# Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+**/build/
+
+# Local Android SDK configuration
+local.properties
+
+# Build packages
+*.apk
+*.aab
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p12
+
+# Native build outputs
+.externalNativeBuild/
+.cxx/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# Captures
+captures/
+
+# Additional certificate and private key files
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
