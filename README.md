@@ -235,4 +235,15 @@ Potential improvements include:
 
 ## 13. License
 
-No open-source license has been specified for this project.
+**Copyright (c) 2026 Abdulrahman M. Shukr — IMBDS Project.**
+
+All Rights Reserved.
+
+All rights to this project, including its source code, documentation,
+design, and original materials, are reserved by the copyright holder.
+
+No part of this project may be copied, modified, distributed,
+published, or used without prior written permission from the copyright holder.
+
+Third-party libraries, tools, and assets remain subject to their
+respective licenses.
